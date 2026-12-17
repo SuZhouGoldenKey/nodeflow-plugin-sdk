@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "pluginId": "example.number",
+  "pluginVersion": "0.1.0",
+  "author": "NodeFlow",
+  "docs": [
+    {
+      "id": "number-guide-zh",
+      "translationKey": "number-guide",
+      "language": "zh",
+      "title": "数值翻倍",
+      "path": "docs/guide-zh.md"
+    },
+    {
+      "id": "number-guide-en",
+      "translationKey": "number-guide",
+      "language": "en",
+      "title": "Double a number",
+      "path": "docs/guide-en.md"
+    }
+  ],
+  "examples": [
+    {
+      "id": "double-zh",
+      "translationKey": "double",
+      "language": "zh",
+      "title": "数值翻倍",
+      "summary": "将输入 21 翻倍，预期结果为 42。不需要宿主能力。",
+      "path": "examples/double-zh.json",
+      "requires": [
+        {
+          "pluginId": "example.number",
+          "version": "=0.1.0"
+        },
+        {
+          "pluginId": "builtin.values",
+          "version": "=0.1.12"
+        }
+      ],
+      "kinds": [
+        "values.source.number",
+        "example.number.double"
+      ]
+    },
+    {
+      "id": "double-en",
+      "translationKey": "double",
+      "language": "en",
+      "title": "Double a number",
+      "summary": "Doubles input 21 to 42. No host capability is needed.",
+      "path": "examples/double-en.json",
+      "requires": [
+        {
+          "pluginId": "example.number",
+          "version": "=0.1.0"
+        },
+        {
+          "pluginId": "builtin.values",
+          "version": "=0.1.12"
+        }
+      ],
+      "kinds": [
+        "values.source.number",
+        "example.number.double"
+      ]
+    }
+  ]
+}

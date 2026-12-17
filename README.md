@@ -4,6 +4,8 @@ NodeFlow 原生插件 SDK。插件可独立编译，运行时安装到支持同�
 
 Standalone SDK for NodeFlow native plugins. The workspace does not depend on the main NodeFlow repository. Built plugins still require a compatible NodeFlow host.
 
+[SDK 开发手册](docs/SDK_GUIDE.md)：从独立项目配置、能力调用到双语资源和发布验收。
+
 ## 快速开始 / Quick start
 
 需要 Rust 工具链。具有当前 SDK 仓库访问权限即可下载源码；不需要 NodeFlow 主仓库权限。当前 SDK 仓库仍为私有，公开分发和许可证需单独确认。

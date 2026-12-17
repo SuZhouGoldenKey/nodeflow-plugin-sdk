@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "input",
+      "kind": "values.source.number",
+      "label": "Input 21",
+      "position": [
+        0,
+        0
+      ],
+      "params": {
+        "value": 21
+      }
+    },
+    {
+      "id": "double",
+      "kind": "example.number.double",
+      "label": "Double a number",
+      "position": [
+        300,
+        0
+      ],
+      "params": {}
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "input",
+      "source_port": "number",
+      "target": "double",
+      "target_port": "input",
+      "edge_type": "default"
+    }
+  ]
+}
