@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/nodeflow-plugin-abi",
+  "crates/nodeflow-plugin-types",
+  "crates/nodeflow-plugin-sdk",
+  "crates/node-support",
+  "crates/process-client",
+  "examples/number",
+]
+
+[workspace.package]
+version = "2.1.5"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+rust-version = "1.86"
+
+[workspace.dependencies]
+# Preserve existing use flow_core::* imports without depending on the host runtime.
+flow-core = { package = "nodeflow-plugin-types", path = "crates/nodeflow-plugin-types" }
+nodeflow-plugin-abi = { path = "crates/nodeflow-plugin-abi" }
+nodeflow-plugin-sdk = { path = "crates/nodeflow-plugin-sdk" }
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+thiserror = "2"
+
+[profile.plugin]
+inherits = "release"
+panic = "unwind"

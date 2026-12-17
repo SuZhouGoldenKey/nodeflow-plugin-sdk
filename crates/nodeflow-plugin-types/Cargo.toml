@@ -1,0 +1,12 @@
+[package]
+name = "nodeflow-plugin-types"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Plugin-side value, catalog and registration types for the NodeFlow ABI."
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true

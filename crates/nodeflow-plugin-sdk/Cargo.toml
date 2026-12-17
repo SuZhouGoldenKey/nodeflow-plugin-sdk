@@ -1,0 +1,16 @@
+[package]
+name = "nodeflow-plugin-sdk"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Wire encoding and the export macro for NodeFlow dynamic node plugins."
+
+[dependencies]
+flow-core.workspace = true
+nodeflow-plugin-abi.workspace = true
+serde_json.workspace = true
+
+[[example]]
+name = "panic_plugin"
+crate-type = ["cdylib"]
